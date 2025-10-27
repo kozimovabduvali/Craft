@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Craft</title>
+  <link rel="stylesheet" href="./css/output.css">
+</head>
+
+<body>
+  <main>
+    <!-- Hero -->
+    <section class="relative hero-section min-h-270 bg-cover bg-no-repeat py-25"
+      style="background-image: url('./assets/hero.jpg');">
+      <div class="relative z-10 w-full max-w-125.25 mx-auto px-5">
+        <!-- Logo -->
+        <a href="#" class="block mb-20">
+          <img src="./assets/logo.png" alt="Logo" class="h-60 mx-auto">
+        </a>
+
+        <h3 class="text-center text-white text-[28px]/[112%] text-border-black mb-15">
+          Многопользовательская онлайн игра
+          в мире The Elder Scrolls, в которомты можешь стать кем захочешь!
+        </h3>
+
+        <a href="#"
+          class="bg-gradient-radial h-[87px] rounded-[9px] uppercase text-[37px]/[100%] drob-shadow-custom text-white text-center flex items-center justify-center px-5 mb-[76px]">
+          НАЧАТЬ ПУТЕШЕСТВИЕ
+        </a>
+
+
+        <div class="flex justify-center gap-4">
+          <a href="#" download=""
+            class="bg-gradient-radial flex items-center justify-center size-[72px] rounded-[7px] p-4">
+            <img src="./assets/mac-icon.png" alt="Icon">
+          </a>
+          <a href="#" download=""
+            class="bg-gradient-radial  flex items-center justify-center size-[72px] rounded-[7px] p-4">
+            <img class="brightness-0 invert" src="./assets/window-icon.png" alt="Icon">
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+
+</html>
